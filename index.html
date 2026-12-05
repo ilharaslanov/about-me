@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ільгар Асланов — про мене</title>
+  <style>
+    :root {
+      --navy: #1b2a41;
+      --navy-soft: #2c4160;
+      --accent: #d9793a;
+      --bg: #eef0f3;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #5f6b7a;
+      --line: #dde2e8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .page {
+      max-width: 940px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(27, 42, 65, 0.12);
+      display: grid;
+      grid-template-columns: 300px 1fr;
+    }
+
+    /* Ліва колонка */
+    .side {
+      background: var(--navy);
+      color: #e8edf3;
+      padding: 28px 24px 32px;
+    }
+
+    .photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 12%;
+      border-radius: 10px;
+      border: 3px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .side h2 {
+      margin: 28px 0 10px;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .side dl { margin: 0; }
+    .side dt { font-size: 13px; color: #9fb0c6; margin-top: 10px; }
+    .side dd { margin: 0; }
+
+    .side ul { margin: 0; padding: 0; list-style: none; }
+    .side li { padding: 3px 0; }
+
+    .side a { color: #ffffff; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Права колонка */
+    .main { padding: 36px 40px 40px; }
+
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.15;
+      color: var(--navy);
+    }
+
+    .role {
+      margin: 8px 0 0;
+      font-size: 18px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .main h2 {
+      margin: 32px 0 14px;
+      padding-bottom: 6px;
+      font-size: 20px;
+      color: var(--navy);
+      border-bottom: 2px solid var(--line);
+    }
+
+    .main p { margin: 0 0 12px; }
+
+    .timeline { margin: 0; padding: 0; list-style: none; }
+
+    .timeline li {
+      position: relative;
+      padding: 0 0 18px 22px;
+      border-left: 2px solid var(--line);
+    }
+
+    .timeline li:last-child { padding-bottom: 0; }
+
+    .timeline li::before {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 6px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .years { font-size: 14px; font-weight: 600; color: var(--navy-soft); }
+    .place { font-weight: 600; }
+    .note { color: var(--muted); }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .tags li {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #f1f4f8;
+      border: 1px solid var(--line);
+      font-size: 15px;
+    }
+
+    footer {
+      max-width: 940px;
+      margin: 16px auto 0;
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 720px) {
+      body { padding: 0; }
+      .page { grid-template-columns: 1fr; border-radius: 0; }
+      .photo { max-width: 260px; margin: 0 auto; }
+      .main { padding: 28px 20px 32px; }
+      h1 { font-size: 28px; }
+      footer { padding: 0 16px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+
+    <aside class="side">
+      <img class="photo" src="photo.jpg" alt="Фотографія Ільгара Асланова">
+
+      <h2>Особисті дані</h2>
+      <dl>
+        <dt>Дата народження</dt>
+        <dd>03.03.1997</dd>
+        <dt>Місце народження</dt>
+        <dd>м. Дніпро, Україна</dd>
+        <dt>Навчальна група</dt>
+        <dd>КТ-26-1/11</dd>
+      </dl>
+
+      <h2>Мови</h2>
+      <ul>
+        <li>Українська — рідна</li>
+      </ul>
+
+      <h2>Контакти</h2>
+      <ul>
+        <li>GitHub: <a href="https://github.com/ilharaslanov">ilharaslanov</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <h1>Асланов Ільгар Асіф&nbsp;огли</h1>
+      <p class="role">Електрогазозварювальник, студент</p>
+
+      <h2>Про мене</h2>
+      <p>
+        Народився й виріс у Дніпрі. За фахом електрогазозварювальник, працюю на
+        підприємстві ЄВРАЗ. Проходив військову службу за напрямом «зв'язківець».
+      </p>
+      <p>
+        Зараз навчаюся та опановую нову для себе сферу — комп'ютерні технології:
+        вивчаю Git, GitHub та основи створення вебсторінок. Ця сторінка — одна з
+        моїх навчальних робіт.
+      </p>
+
+      <h2>Освіта</h2>
+      <ul class="timeline">
+        <li>
+          <div class="years">2013 — 2016</div>
+          <div class="place">ДВПУ №22</div>
+          <div class="note">Спеціальність: електрогазозварювальник</div>
+        </li>
+        <li>
+          <div class="years">2003 — 2013</div>
+          <div class="place">ЗСШ №10, м. Дніпро</div>
+          <div class="note">Повна загальна середня освіта</div>
+        </li>
+      </ul>
+
+      <h2>Досвід</h2>
+      <ul class="timeline">
+        <li>
+          <div class="years">2018 — дотепер</div>
+          <div class="place">ЄВРАЗ</div>
+          <div class="note">Електрогазозварювальник</div>
+        </li>
+        <li>
+          <div class="years">2017 — 2018</div>
+          <div class="place">Військова служба</div>
+          <div class="note">Напрям: зв'язківець</div>
+        </li>
+        <li>
+          <div class="years">2016 — 2017</div>
+          <div class="place">ЄВРАЗ</div>
+          <div class="note">Електрогазозварювальник</div>
+        </li>
+      </ul>
+
+      <h2>Навички</h2>
+      <ul class="tags">
+        <li>Електрогазозварювання</li>
+        <li>Читання креслень</li>
+        <li>Дотримання техніки безпеки</li>
+        <li>Робота в команді</li>
+        <li>Засоби зв'язку</li>
+        <li>Git і GitHub</li>
+        <li>HTML і CSS (початковий рівень)</li>
+      </ul>
+
+      <h2>Захоплення</h2>
+      <ul class="tags">
+        <li>Футбол</li>
+        <li>Риболовля</li>
+        <li>Автомобілі</li>
+        <li>Комп'ютерні технології</li>
+      </ul>
+    </main>
+
+  </div>
+
+  <footer>© 2026 Ільгар Асланов. Навчальна робота.</footer>
+
+</body>
+</html>
